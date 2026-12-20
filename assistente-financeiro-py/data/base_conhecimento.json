@@ -1,0 +1,149 @@
+[
+  {
+    "id": "reserva-emergencia",
+    "categoria": "Primeiros passos",
+    "titulo": "Reserva de emergência",
+    "palavras_chave": ["reserva de emergência", "reserva", "emergência", "imprevisto", "começar a investir", "por onde começar"],
+    "conteudo": "A reserva de emergência é um dinheiro guardado para imprevistos (perda de renda, problema de saúde, conserto urgente). Uma referência comum é acumular de 3 a 12 meses do custo de vida mensal, conforme a estabilidade da renda de cada pessoa. Ela deve ficar em investimentos com baixo risco e liquidez diária, como o Tesouro Selic ou CDBs com liquidez diária, porque o objetivo é ter o dinheiro disponível quando precisar, e não buscar a maior rentabilidade."
+  },
+  {
+    "id": "renda-fixa-variavel",
+    "categoria": "Conceitos básicos",
+    "titulo": "Renda fixa e renda variável",
+    "palavras_chave": ["renda fixa", "renda variável", "diferença", "tipos de investimento", "classes de ativos"],
+    "conteudo": "Na renda fixa, a forma de remuneração é definida na contratação (pós-fixada, prefixada ou atrelada à inflação), o que dá mais previsibilidade. Exemplos: Tesouro Direto, CDB, LCI e LCA. Na renda variável, o retorno não é conhecido de antemão e depende do preço de mercado, podendo haver ganhos ou perdas. Exemplos: ações, fundos imobiliários (FIIs) e ETFs. Renda fixa não significa risco zero: existe risco de crédito do emissor e risco de marcação a mercado se o título for vendido antes do vencimento."
+  },
+  {
+    "id": "tesouro-selic",
+    "categoria": "Renda fixa",
+    "titulo": "Tesouro Selic",
+    "palavras_chave": ["tesouro selic", "selic", "tesouro direto", "título público", "pós-fixado"],
+    "conteudo": "O Tesouro Selic é um título público pós-fixado, cuja rentabilidade acompanha a taxa Selic. É considerado um dos investimentos de menor risco do país, pois quem garante o pagamento é o governo federal, e tem liquidez diária (dá para resgatar em dias úteis). Por isso costuma ser usado na reserva de emergência. Há cobrança de taxa de custódia da B3 e de Imposto de Renda pela tabela regressiva, e o valor mínimo de investimento é baixo."
+  },
+  {
+    "id": "tesouro-ipca",
+    "categoria": "Renda fixa",
+    "titulo": "Tesouro IPCA+",
+    "palavras_chave": ["tesouro ipca", "ipca+", "inflação", "longo prazo", "renda+", "educa+", "aposentadoria"],
+    "conteudo": "O Tesouro IPCA+ paga uma taxa fixa definida na compra somada à variação da inflação (IPCA), protegendo o poder de compra no longo prazo. Se for vendido antes do vencimento, o preço pode oscilar (marcação a mercado) e gerar ganho ou perda. Por isso é mais indicado para objetivos de longo prazo com data definida, mantendo o título até o vencimento."
+  },
+  {
+    "id": "tesouro-prefixado",
+    "categoria": "Renda fixa",
+    "titulo": "Tesouro Prefixado",
+    "palavras_chave": ["tesouro prefixado", "prefixado", "taxa fixa", "marcação a mercado"],
+    "conteudo": "No Tesouro Prefixado a taxa de juros é definida no momento da compra, então a pessoa sabe quanto receberá no vencimento se mantiver o título até lá. Se vender antes, o preço depende das taxas de juros do mercado naquele dia e pode haver prejuízo. Se os juros sobem, o preço dos títulos prefixados já emitidos tende a cair."
+  },
+  {
+    "id": "cdb",
+    "categoria": "Renda fixa",
+    "titulo": "CDB (Certificado de Depósito Bancário)",
+    "palavras_chave": ["cdb", "certificado de depósito bancário", "banco", "100% do cdi", "liquidez diária", "emissor"],
+    "conteudo": "O CDB é um título emitido por bancos para captar dinheiro: a pessoa empresta ao banco e recebe juros. Pode ser pós-fixado (por exemplo, um percentual do CDI), prefixado ou atrelado à inflação, e pode ter liquidez diária ou só no vencimento. Tem cobertura do FGC dentro dos limites da regra e pagamento de Imposto de Renda pela tabela regressiva. Vale comparar a rentabilidade, o prazo, a liquidez e a solidez do banco emissor."
+  },
+  {
+    "id": "lci-lca",
+    "categoria": "Renda fixa",
+    "titulo": "LCI e LCA",
+    "palavras_chave": ["lci", "lca", "letra de crédito imobiliário", "letra de crédito do agronegócio", "isento", "isenção"],
+    "conteudo": "LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) são títulos de renda fixa emitidos por instituições financeiras ligados aos setores imobiliário e do agronegócio. Para pessoa física, os rendimentos costumam ser isentos de Imposto de Renda, e há cobertura do FGC dentro dos limites. Normalmente têm prazo mínimo de carência, então nem sempre há liquidez diária. É preciso conferir as regras vigentes de tributação."
+  },
+  {
+    "id": "fgc",
+    "categoria": "Segurança",
+    "titulo": "FGC (Fundo Garantidor de Créditos)",
+    "palavras_chave": ["fgc", "fundo garantidor de créditos", "garantia", "banco quebrar", "proteção", "limite"],
+    "conteudo": "O FGC é uma entidade privada sem fins lucrativos que protege depositantes e investidores caso uma instituição financeira associada quebre. A cobertura é de até R$ 250 mil por CPF e por instituição, com um limite global de R$ 1 milhão a cada 4 anos. Protege produtos como CDB, LCI, LCA e poupança, mas não cobre ações, FIIs, fundos de investimento nem títulos do Tesouro Direto (estes têm outra natureza de risco). Os valores podem ser atualizados, então vale conferir no site do FGC."
+  },
+  {
+    "id": "acoes",
+    "categoria": "Renda variável",
+    "titulo": "Ações",
+    "palavras_chave": ["ações", "ação", "bolsa de valores", "b3", "acionista", "sócio", "papel"],
+    "conteudo": "Ação é uma pequena parte do capital de uma empresa. Quem compra ações vira sócio e pode ganhar com a valorização do preço e com a distribuição de lucros (dividendos), mas também pode perder dinheiro, pois o preço oscila conforme a empresa, o setor e a economia. Em geral, ações são mais indicadas para objetivos de longo prazo e para quem aceita oscilações. Estudar a empresa e diversificar ajuda a reduzir o risco."
+  },
+  {
+    "id": "dividendos",
+    "categoria": "Renda variável",
+    "titulo": "Dividendos e proventos",
+    "palavras_chave": ["dividendos", "dividendo", "proventos", "juros sobre capital próprio", "jcp", "dividend yield"],
+    "conteudo": "Dividendos são parte do lucro das empresas distribuída aos acionistas. Também existem os juros sobre capital próprio (JCP), outra forma de remunerar sócios. O dividend yield mede quanto uma empresa pagou de proventos em relação ao preço da ação. Um dividend yield alto não é garantia de boa empresa, e as empresas podem reduzir ou suspender pagamentos. As regras de tributação de proventos mudam com o tempo e devem ser conferidas."
+  },
+  {
+    "id": "fiis",
+    "categoria": "Renda variável",
+    "titulo": "Fundos imobiliários (FIIs)",
+    "palavras_chave": ["fii", "fiis", "fundos imobiliários", "fundo imobiliário", "aluguel", "cotas", "tijolo"],
+    "conteudo": "Fundos de Investimento Imobiliário (FIIs) reúnem dinheiro de várias pessoas para investir em imóveis (fundos de tijolo) ou em títulos ligados ao setor imobiliário, como CRIs (fundos de papel). Os investidores compram cotas na bolsa e costumam receber rendimentos mensais, com origem em aluguéis ou juros. O preço das cotas oscila, os rendimentos não são garantidos e pode haver vacância, inadimplência e queda no valor das cotas."
+  },
+  {
+    "id": "etfs",
+    "categoria": "Renda variável",
+    "titulo": "ETFs (fundos de índice)",
+    "palavras_chave": ["etf", "etfs", "fundo de índice", "ibovespa", "bova11", "índice"],
+    "conteudo": "ETFs (Exchange Traded Funds) são fundos negociados na bolsa que buscam replicar um índice, como o Ibovespa ou o S&P 500. Com uma única cota, a pessoa passa a ter exposição a vários ativos de uma vez, o que facilita a diversificação e costuma ter taxas baixas. Ainda assim é renda variável: o valor da cota acompanha o índice e pode cair."
+  },
+  {
+    "id": "perfil-investidor",
+    "categoria": "Primeiros passos",
+    "titulo": "Perfil de investidor",
+    "palavras_chave": ["perfil de investidor", "perfil", "conservador", "moderado", "arrojado", "suitability", "tolerância a risco"],
+    "conteudo": "O perfil de investidor descreve a tolerância ao risco, os objetivos e o prazo de cada pessoa. De forma geral, o perfil conservador prioriza segurança e liquidez, o moderado aceita alguma oscilação em busca de mais retorno e o arrojado aceita oscilações maiores. As corretoras aplicam um questionário (análise de perfil do investidor, API) para orientar a oferta de produtos. O perfil pode mudar ao longo da vida, e conhecer o próprio perfil ajuda a evitar decisões por impulso."
+  },
+  {
+    "id": "diversificacao",
+    "categoria": "Conceitos básicos",
+    "titulo": "Diversificação",
+    "palavras_chave": ["diversificação", "diversificar", "ovos na mesma cesta", "carteira", "alocação", "concentração"],
+    "conteudo": "Diversificar é distribuir o dinheiro entre diferentes tipos de ativos, setores e emissores, para que o resultado ruim de um deles não comprometa toda a carteira. A diversificação reduz o risco específico, mas não elimina o risco de mercado, e não garante lucro. Concentrar tudo em um único ativo aumenta a chance de perdas grandes."
+  },
+  {
+    "id": "risco-liquidez-rentabilidade",
+    "categoria": "Conceitos básicos",
+    "titulo": "Risco, liquidez e rentabilidade",
+    "palavras_chave": ["risco", "liquidez", "rentabilidade", "retorno", "rendimento", "relação risco retorno", "prazo"],
+    "conteudo": "Três características ajudam a comparar investimentos: rentabilidade (quanto rende), risco (a chance de perder dinheiro ou de o resultado ser diferente do esperado) e liquidez (a rapidez para transformar o investimento em dinheiro). Em geral, quanto maior o retorno potencial, maior o risco. Também é preciso considerar o prazo do objetivo: dinheiro que será usado logo exige mais segurança e liquidez."
+  },
+  {
+    "id": "selic-cdi-inflacao",
+    "categoria": "Economia",
+    "titulo": "Selic, CDI e inflação (IPCA)",
+    "palavras_chave": ["selic", "cdi", "ipca", "inflação", "juros", "taxa básica", "banco central", "copom"],
+    "conteudo": "A Selic é a taxa básica de juros da economia, definida pelo Copom do Banco Central. O CDI é a taxa de referência para empréstimos entre bancos e anda muito próximo da Selic, sendo usado como referência de rentabilidade em muitos investimentos de renda fixa. A inflação, medida no Brasil principalmente pelo IPCA, é o aumento geral dos preços e reduz o poder de compra. Um investimento só preserva o poder de compra se render acima da inflação."
+  },
+  {
+    "id": "juros-compostos",
+    "categoria": "Conceitos básicos",
+    "titulo": "Juros compostos",
+    "palavras_chave": ["juros compostos", "juros sobre juros", "aportes", "tempo", "bola de neve", "aporte mensal", "simulação"],
+    "conteudo": "Nos juros compostos, os rendimentos de cada período são somados ao capital e passam a render também, o chamado juros sobre juros. Quanto mais tempo o dinheiro fica investido e quanto mais regulares forem os aportes, maior o efeito. A fórmula básica é Montante = Capital x (1 + taxa) elevado ao número de períodos. Os resultados de simulações dependem de taxas hipotéticas, que não são garantidas."
+  },
+  {
+    "id": "imposto-renda-renda-fixa",
+    "categoria": "Impostos e custos",
+    "titulo": "Imposto de Renda na renda fixa e IOF",
+    "palavras_chave": ["imposto de renda", "ir", "tabela regressiva", "iof", "tributação", "come-cotas", "imposto", "custos"],
+    "conteudo": "Em investimentos de renda fixa tributados, o Imposto de Renda incide sobre o rendimento (não sobre o valor investido) pela tabela regressiva: 22,5% em aplicações de até 180 dias, 20% de 181 a 360 dias, 17,5% de 361 a 720 dias e 15% acima de 720 dias. Resgates em menos de 30 dias também podem ter IOF. Existem investimentos isentos para pessoa física, como LCI e LCA. As regras mudam, então é importante conferir a legislação vigente."
+  },
+  {
+    "id": "como-comecar-corretora",
+    "categoria": "Primeiros passos",
+    "titulo": "Como começar a investir: corretoras e B3",
+    "palavras_chave": ["corretora", "como investir", "abrir conta", "home broker", "b3", "começar", "primeiro investimento", "iniciante"],
+    "conteudo": "Para investir em ativos negociados em bolsa (ações, FIIs, ETFs) e em títulos do Tesouro Direto, a pessoa precisa abrir conta em uma corretora ou banco autorizado pelo Banco Central e pela CVM. Antes de escolher, vale comparar taxas, plataforma e reputação. Um caminho comum para iniciantes é: organizar o orçamento, montar a reserva de emergência, conhecer o próprio perfil e só então estudar outros investimentos, começando com valores pequenos."
+  },
+  {
+    "id": "criptomoedas",
+    "categoria": "Renda variável",
+    "titulo": "Criptomoedas",
+    "palavras_chave": ["criptomoedas", "cripto", "bitcoin", "ethereum", "blockchain", "volatilidade"],
+    "conteudo": "Criptomoedas, como o Bitcoin, são ativos digitais registrados em blockchain. Costumam ter volatilidade muito alta, ou seja, os preços sobem e caem com intensidade, e não têm garantia do FGC. Quem decide investir em cripto geralmente destina apenas uma pequena parte do patrimônio, aquela que pode suportar perder, e precisa estudar o ativo e os cuidados de segurança (como a guarda das chaves)."
+  },
+  {
+    "id": "golpes-promessas",
+    "categoria": "Segurança",
+    "titulo": "Golpes e promessas de ganho garantido",
+    "palavras_chave": ["golpe", "pirâmide", "ganho garantido", "lucro garantido", "promessa", "fraude", "rentabilidade absurda", "robô", "sinais"],
+    "conteudo": "Desconfie de qualquer oferta que prometa lucro garantido, rentabilidade muito acima do mercado ou retorno sem risco: investimento legítimo não garante ganhos altos sem risco. Sinais de alerta incluem pressa para decidir, pedido de pagamento em contas de pessoas físicas, ausência de registro e exigência de indicar novos participantes. Antes de investir, confirme se a empresa e o profissional são autorizados pela CVM ou pelo Banco Central."
+  }
+]

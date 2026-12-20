@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fin | Assistente de educação financeira</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;background:#f5f7fa;color:#1c2430}
+  h1{font-size:1.3rem;margin:.2rem 0}
+  small{color:#5b6675}
+  #chat{background:#fff;border-radius:12px;padding:12px;min-height:320px;max-height:60vh;overflow-y:auto;margin:12px 0;border:1px solid #dde3ea}
+  .msg{margin:8px 0;padding:10px 12px;border-radius:10px;white-space:pre-wrap;line-height:1.4}
+  .user{background:#dbeafe;margin-left:15%}
+  .bot{background:#eef2f6;margin-right:15%}
+  .fontes{display:block;margin-top:6px;font-size:.8rem;color:#5b6675}
+  form{display:flex;gap:8px}
+  input{flex:1;padding:10px;border-radius:8px;border:1px solid #c5ced9;font-size:1rem}
+  button{padding:10px 16px;border:0;border-radius:8px;background:#1d4ed8;color:#fff;font-size:1rem;cursor:pointer}
+  button:disabled{opacity:.6}
+</style>
+</head>
+<body>
+<h1>Fin, assistente de educação financeira</h1>
+<small>Modo: {{MODO}} · Conteúdo educativo, não é recomendação de investimento.</small>
+<div id="chat"><div class="msg bot">Olá! Sou o Fin. Pergunte sobre reserva de emergência, Tesouro Direto, CDB, ações, FIIs, impostos ou golpes.</div></div>
+<form id="form">
+  <input id="texto" placeholder="Ex.: O que é Tesouro Selic?" autocomplete="off" autofocus>
+  <button id="enviar">Enviar</button>
+</form>
+<script>
+const chat = document.getElementById('chat');
+const form = document.getElementById('form');
+const texto = document.getElementById('texto');
+const botao = document.getElementById('enviar');
+const historico = [];
+
+function adicionar(classe, conteudo, fontes) {
+  const div = document.createElement('div');
+  div.className = 'msg ' + classe;
+  div.textContent = conteudo;
+  if (fontes && fontes.length) {
+    const f = document.createElement('span');
+    f.className = 'fontes';
+    f.textContent = 'Fontes: ' + fontes.join('; ');
+    div.appendChild(f);
+  }
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+}
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const pergunta = texto.value.trim();
+  if (!pergunta) return;
+  adicionar('user', pergunta);
+  texto.value = '';
+  botao.disabled = true;
+  try {
+    const r = await fetch('/api/chat', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ pergunta, historico })
+    });
+    const dados = await r.json();
+    adicionar('bot', dados.resposta || dados.erro, dados.fontes);
+    historico.push({ role: 'user', content: pergunta }, { role: 'assistant', content: dados.resposta });
+  } catch {
+    adicionar('bot', 'Não consegui falar com o servidor. Tente novamente.');
+  }
+  botao.disabled = false;
+  texto.focus();
+});
+</script>
+</body>
+</html>
